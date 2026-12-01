@@ -1,0 +1,5 @@
+count:3
+total:5000.0
+mean:1666.6666666666667
+minimum:1000.0
+maximum:2500.0

@@ -1,0 +1,3 @@
+The number of Lines is : 5 
+ The number of Words is : 26  
+ 

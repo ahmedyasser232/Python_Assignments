@@ -1,0 +1,3 @@
+Line 3 : Value invalid -300 The Reason is could not convert string to float: 'invalid -300 \n'
+ Line 4 : Value 0 The Reason is Amount must be greater than zero
+ 
